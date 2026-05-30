@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoiceBot Buddy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1>VoiceBot Buddy</h1>
+        <p>A friendly voice assistant built for universal web access.</p>
+      </div>
+      <div class="status-pill" id="support-status">Checking browser support…</div>
+    </header>
+
+    <main>
+      <section class="hero-card">
+        <h2>Ask it a question by speaking or typing</h2>
+        <p>Try questions like:</p>
+        <ul>
+          <li>What should we know about your life story in a few sentences?</li>
+          <li>What’s your #1 superpower?</li>
+          <li>What are the top 3 areas you’d like to grow in?</li>
+          <li>What misconception do your coworkers have about you?</li>
+          <li>How do you push your boundaries and limits?</li>
+        </ul>
+      </section>
+
+      <section class="controls-card">
+        <div class="voice-controls">
+          <button id="start-button" class="action-button">Start Recording</button>
+          <button id="stop-button" class="action-button secondary" disabled>Stop</button>
+          <span id="listening-indicator" class="indicator">Not listening</span>
+        </div>
+        <div class="manual-entry">
+          <label for="question-input">Type a question:</label>
+          <textarea id="question-input" rows="3" placeholder="Ask anything the bot can answer"></textarea>
+          <button id="send-button" class="action-button">Send</button>
+        </div>
+      </section>
+
+      <section class="conversation-card" aria-live="polite">
+        <h3>Conversation</h3>
+        <div id="conversation" class="conversation"></div>
+      </section>
+
+      <section class="notes-card">
+        <h3>How it works</h3>
+        <p>This web app uses your browser's speech recognition and speech synthesis to make voice chat easy. It runs entirely locally and does not require an API key.</p>
+        <p>If your browser does not support voice recognition, use the text input and press Send.</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
